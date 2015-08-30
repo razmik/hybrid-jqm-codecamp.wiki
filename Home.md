@@ -2,8 +2,6 @@ Welcome to the hybrid-jqm-codecamp wiki!
 
 This is the guide to get started with Hybrid Mobile App Development using jQuery Mobile.
 
-This tutorial in detail can be found at [Demo Flow (with Code)](https://github.com/razmik/hybrid-jqm-codecamp/blob/master/Demo%20steps/Demo%20flow%20(with%20Code).txt)
-
 Demo flow as follows.
 
 ### STEP 0 - Prerequisite
@@ -33,6 +31,8 @@ Demo flow as follows.
 2. Add platform: cordova platform add android (To do this you need to move into codecamp folder. i.e cd codecamp)
 
 ### STEP 2 - jQuery Mobile
+
+This tutorial in detail can be found at [Demo Flow (with Code)](https://github.com/razmik/hybrid-jqm-codecamp/blob/master/Demo%20steps/Demo%20flow%20(with%20Code).txt)
 
 1. Available Hybrid Mobile Frameworks ([Compare](http://mobile-frameworks-comparison-chart.com/))  
 2. JQuery Mobile References  
